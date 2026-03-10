@@ -1,0 +1,69 @@
+/* Please see documentation at https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-dofrga57oq] {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+}
+
+a[b-dofrga57oq] {
+    color: #9C90FC;
+}
+
+.btn-primary[b-dofrga57oq] {
+    color: #132426;
+    background-color: #9C90FC;
+    border-color: #7C6FE0
+}
+
+.nav-pills .nav-link.active[b-dofrga57oq], .nav-pills .show > .nav-link[b-dofrga57oq] {
+    color: #132426;
+    background-color: #9C90FC;
+    border-color: #7C6FE0
+}
+
+.border-top[b-dofrga57oq] {
+    border-top: 1px solid #e5e5e5;
+}
+
+.border-bottom[b-dofrga57oq] {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-dofrga57oq] {
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-dofrga57oq] {
+    font-size: 1rem;
+    line-height: inherit;
+}
+
+.footer[b-dofrga57oq] {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 60px;
+}
+/* site.user.css */
+body[b-dofrga57oq] {
+    background-color: #132426; /* navy */
+    color: #ccc; /* gris claro para leer en oscuro */
+    font-family: 'Open Sans', sans-serif;
+}
+
+.navbar[b-dofrga57oq] {
+    background-color: #9C90FC; /* lila */
+}
+
+    .navbar a[b-dofrga57oq], .navbar-brand[b-dofrga57oq] {
+        color: #132426; /* navy */
+    }
+
+h1[b-dofrga57oq], h2[b-dofrga57oq], h3[b-dofrga57oq] {
+    font-family: 'Space Mono', monospace;
+    color: #9C90FC; /* lila */
+}
+

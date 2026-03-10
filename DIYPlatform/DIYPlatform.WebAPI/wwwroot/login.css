@@ -1,0 +1,88 @@
+﻿:root {
+    --main-bg: #f5f5f5;
+    --container-bg: white;
+    --primary-color: #0d47a1;
+    --secondary-bg: #cfd8dc;
+    --text-color: #263238;
+    --border-color: #cfd8dc;
+}
+
+/* Fondo general */
+body, html {
+    height: 100%;
+    margin: 0;
+    background-color: var(--main-bg);
+    font-family: Arial, Tahoma, Serif;
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor centrado y elegante */
+.login-container {
+    background-color: var(--container-bg);
+    border: 1px solid var(--border-color);
+    padding: 2rem;
+    width: 360px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+h1 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+/* Labels sobrios */
+label {
+    font-weight: 600;
+    margin-top: 1rem;
+    display: block;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 0.5rem;
+    border: 1px solid #b0bec5;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+/* Botón de login */
+button {
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 0.75rem;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+    button:hover {
+        background-color: #1565c0;
+    }
+
+    button:disabled {
+        background-color: #90a4ae;
+        color: #eceff1;
+        cursor: not-allowed;
+    }

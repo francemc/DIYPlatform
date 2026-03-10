@@ -1,0 +1,85 @@
+﻿@model DIYPlatform.WebApp.ViewModels.UserVM
+
+@{
+    ViewData["Title"] = "ProfileDetails";
+}
+
+<h1>Profile Details</h1>
+<hr />
+<div id="profileDetails">
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Username)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Username)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.FirstName)
+        </dt>
+        <dd class="col-sm-10" id="FirstName">
+            @Html.DisplayFor(model => model.FirstName)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.LastName)
+        </dt>
+        <dd class="col-sm-10" id="LastName">
+            @Html.DisplayFor(model => model.LastName)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Email)
+        </dt>
+        <dd class="col-sm-10" id="Email">
+            @Html.DisplayFor(model => model.Email)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Phone)
+        </dt>
+        <dd class="col-sm-10" id="Phone">
+            @Html.DisplayFor(model => model.Phone)
+        </dd>
+        <div id="ajaxPlaceholder">Some content</div>
+    </dl>
+    <button id="ajaxUpdate" class="btn btn-success">Update Data</button>
+    <button id="ajaxHtmlButton" class="btn btn-primary">Update HTML</button>
+    <form asp-controller="User" asp-action="AjaxHtml"
+          data-ajax="true" data-ajaxmethod="GET" data-ajax-update="#ajaxPlaceholder">
+        <input type="submit" class="btn btn-primary" value="Unobtrusive update" />
+    </form>
+    <a href="#" class="btn btn-info"
+       data-ajax="true" data-ajaxmethod="GET" data-ajax-url="/User/AjaxHtml" data-ajax-update="#ajaxPlaceholder">Unobtrusive update 2</a>
+
+</div>
+<div>
+    @Html.ActionLink("Edit Profile", "ProfileEdit", new { id = Model.Id }) |
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    <script>
+        const modelId = "@Model.Id";
+        $("#ajaxUpdate").click(() => {
+            $.ajax({
+                url: `/User/GetProfileData/${modelId}`,
+                method: "GET"
+            })
+                .done((data) => {
+                    debugger;
+                    $("#FirstName").text(data.firstName);
+                    $("#LastName").text(data.lastName);
+                    $("#Email").text(data.email);
+                    $("#Phone").text(data.phone);
+                });
+        });
+
+        $("#ajaxHtmlButton").click(() => {
+            $.ajax({
+                url: "/User/AjaxHtml"
+            })
+                .done((resultHtml) => {
+                    $("#ajaxPlaceholder").html(resultHtml);
+                })
+
+        });
+    </script>
+}

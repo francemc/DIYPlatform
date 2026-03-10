@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\DIYPlatform.WebAPI.props" />
+</Project>

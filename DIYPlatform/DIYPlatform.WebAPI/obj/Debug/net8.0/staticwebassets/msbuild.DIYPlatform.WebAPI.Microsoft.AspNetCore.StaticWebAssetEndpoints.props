@@ -1,0 +1,88 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/login.7twe7fof06.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\login.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"7twe7fof06"},{"Name":"integrity","Value":"sha256-ZR8bbE9g\u002BXy1RTRc6d2RImbIDs2cl28sGA7w7tilFfY="},{"Name":"label","Value":"_content/DIYPlatform.WebAPI/login.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"988"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022ZR8bbE9g\u002BXy1RTRc6d2RImbIDs2cl28sGA7w7tilFfY=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 16:02:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/login.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\login.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-CbYrtb75vTEJCpDtbmUBMaJPsI0MH1yDAlH44qrIG1o="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1789"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022CbYrtb75vTEJCpDtbmUBMaJPsI0MH1yDAlH44qrIG1o=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 17:56:16 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/login.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\login.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-bNW9T9FQkImb6iwGuCqpxH8UyTCzPXbmlXhOd/RilAo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"969"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022bNW9T9FQkImb6iwGuCqpxH8UyTCzPXbmlXhOd/RilAo=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 16:51:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/login.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\login.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ZR8bbE9g\u002BXy1RTRc6d2RImbIDs2cl28sGA7w7tilFfY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"988"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022ZR8bbE9g\u002BXy1RTRc6d2RImbIDs2cl28sGA7w7tilFfY=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 16:02:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/login.ldmbgkxynu.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\login.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ldmbgkxynu"},{"Name":"integrity","Value":"sha256-CbYrtb75vTEJCpDtbmUBMaJPsI0MH1yDAlH44qrIG1o="},{"Name":"label","Value":"_content/DIYPlatform.WebAPI/login.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1789"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022CbYrtb75vTEJCpDtbmUBMaJPsI0MH1yDAlH44qrIG1o=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 17:56:16 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/login.smuql2xub6.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\login.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"smuql2xub6"},{"Name":"integrity","Value":"sha256-bNW9T9FQkImb6iwGuCqpxH8UyTCzPXbmlXhOd/RilAo="},{"Name":"label","Value":"_content/DIYPlatform.WebAPI/login.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"969"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022bNW9T9FQkImb6iwGuCqpxH8UyTCzPXbmlXhOd/RilAo=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 16:51:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/logs.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\logs.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-YcysVr/FyJHRyL6C1HCKuyfGxGYVDc4npJQZ283DqA4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2933"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022YcysVr/FyJHRyL6C1HCKuyfGxGYVDc4npJQZ283DqA4=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 17:43:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/logs.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\logs.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-saQdTLRP7UfcD4qTAynfUHEFmlHoA9qB2BTEdBkpHr8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1685"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022saQdTLRP7UfcD4qTAynfUHEFmlHoA9qB2BTEdBkpHr8=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 17:43:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/logs.jnshw4869g.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\logs.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"jnshw4869g"},{"Name":"integrity","Value":"sha256-saQdTLRP7UfcD4qTAynfUHEFmlHoA9qB2BTEdBkpHr8="},{"Name":"label","Value":"_content/DIYPlatform.WebAPI/logs.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1685"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022saQdTLRP7UfcD4qTAynfUHEFmlHoA9qB2BTEdBkpHr8=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 17:43:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/logs.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\logs.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-iI7zIv7ztFm9WluwN7M9uk7xUBiuScCq5pt8LOLVefg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1794"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022iI7zIv7ztFm9WluwN7M9uk7xUBiuScCq5pt8LOLVefg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 15:56:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/logs.o4plfsi274.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\logs.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"o4plfsi274"},{"Name":"integrity","Value":"sha256-iI7zIv7ztFm9WluwN7M9uk7xUBiuScCq5pt8LOLVefg="},{"Name":"label","Value":"_content/DIYPlatform.WebAPI/logs.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1794"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022iI7zIv7ztFm9WluwN7M9uk7xUBiuScCq5pt8LOLVefg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 15:56:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/logs.rhy0x1e194.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\logs.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"rhy0x1e194"},{"Name":"integrity","Value":"sha256-YcysVr/FyJHRyL6C1HCKuyfGxGYVDc4npJQZ283DqA4="},{"Name":"label","Value":"_content/DIYPlatform.WebAPI/logs.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2933"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022YcysVr/FyJHRyL6C1HCKuyfGxGYVDc4npJQZ283DqA4=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 17:43:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/spinner.a0q8pqn7vp.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\spinner.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"a0q8pqn7vp"},{"Name":"integrity","Value":"sha256-VjkTnzjicuKVYNASLTl73h6bUKAn7r/UE\u002BtnUB6XWE4="},{"Name":"label","Value":"_content/DIYPlatform.WebAPI/spinner.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"383"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022VjkTnzjicuKVYNASLTl73h6bUKAn7r/UE\u002BtnUB6XWE4=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 14:50:36 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DIYPlatform.WebAPI/spinner.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\spinner.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-VjkTnzjicuKVYNASLTl73h6bUKAn7r/UE\u002BtnUB6XWE4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"383"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022VjkTnzjicuKVYNASLTl73h6bUKAn7r/UE\u002BtnUB6XWE4=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Jun 2025 14:50:36 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

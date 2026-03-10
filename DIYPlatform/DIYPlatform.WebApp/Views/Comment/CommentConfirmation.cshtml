@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Comment Comfirmation";
+ 
+}
+
+<div class="container mt-5 text-center">
+    <h2>Comment publish sucessfully ✅</h2>
+    <p>Redirecting to project list in a few seconds...</p>
+    <a asp-controller="Model" asp-action="Index" class="btn btn-primary mt-3">Go now</a>
+</div>
+
+<!-- Redirección automática después de 5 segundos -->
+<script>
+    setTimeout(function () {
+        window.location.href = '@Url.Action("Index", "Model")';
+    }, 5000);
+</script>

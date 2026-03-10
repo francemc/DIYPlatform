@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "DIYPlatform.WebApp.Controllers.UserHomeController",
+    "Method": "Index",
+    "RelativePath": "api/UserHome",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

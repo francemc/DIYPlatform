@@ -1,0 +1,920 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Mapping\\MaterialMapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Mapping\\MaterialMapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\MaterialDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Dtos\\MaterialDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\MaterialController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Controllers\\MaterialController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\ProjectController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Controllers\\ProjectController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\DIYPlatformContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.BL\\Models\\DIYPlatformContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\Tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.BL\\Models\\Tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Mapping\\ProjectMapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Mapping\\ProjectMapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\UserLoginDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Dtos\\UserLoginDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\CreateProjectDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Dtos\\CreateProjectDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\ProjectDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Dtos\\ProjectDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\UserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Dtos\\UserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Security\\PasswordHashProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Security\\PasswordHashProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Security\\JwtTokenProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Security\\JwtTokenProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Service\\LoggingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Service\\LoggingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\3DModelTag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.BL\\Models\\3DModelTag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.BL\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\DIYPlatform.WebAPI.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\DIYPlatform.WebAPI.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\3DModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.BL\\Models\\3DModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\DIYPlatform.BL.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.BL\\DIYPlatform.BL.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\DIYPlatform.BL.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.BL\\DIYPlatform.BL.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\CommentController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Controllers\\CommentController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\AreaVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\ViewModels\\AreaVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\UserHomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Controllers\\UserHomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\CommentController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Controllers\\CommentController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\SearchVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\ViewModels\\SearchVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\EditProjectVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\ViewModels\\EditProjectVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\CreateProjectVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\ViewModels\\CreateProjectVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\ProjectVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\ViewModels\\ProjectVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\MaterialVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\ViewModels\\MaterialVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\UserVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\ViewModels\\UserVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\CommentVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\ViewModels\\CommentVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\LoginVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\ViewModels\\LoginVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileDetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Views\\User\\ProfileDetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileEdit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Views\\User\\ProfileEdit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileEditBackup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Views\\User\\ProfileEditBackup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\AreaController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Controllers\\AreaController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileDetailsBackup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Views\\User\\ProfileDetailsBackup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Mapping\\AreaMapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebAPI\\Mapping\\AreaMapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\AjaxTest\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Views\\AjaxTest\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\AjaxTest\\AjaxHtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Views\\AjaxTest\\AjaxHtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\ProjectController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Controllers\\ProjectController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\AutoMapper\\MappingProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\AutoMapper\\MappingProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Services\\IProjectRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.BL\\Services\\IProjectRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\MaterialController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Controllers\\MaterialController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Services\\ICaching.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Services\\ICaching.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Services\\Caching.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Services\\Caching.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Services\\ProjectRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.BL\\Services\\ProjectRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\Project\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Views\\Project\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\AreaController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DIYPlatform.WebApp\\Controllers\\AreaController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MaterialDto.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\MaterialDto.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Dtos\\MaterialDto.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\MaterialDto.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Dtos\\MaterialDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:43:45.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MaterialMapping.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Mapping\\MaterialMapping.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Mapping\\MaterialMapping.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Mapping\\MaterialMapping.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Mapping\\MaterialMapping.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:43:30.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MaterialController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\MaterialController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Controllers\\MaterialController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\MaterialController.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Controllers\\MaterialController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAHoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T19:27:02.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Controllers\\ProjectController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T23:01:28.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DIYPlatformContext.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\DIYPlatformContext.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.BL\\Models\\DIYPlatformContext.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\DIYPlatformContext.cs",
+              "RelativeToolTip": "DIYPlatform.BL\\Models\\DIYPlatformContext.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAUwIgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T18:22:38.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\Tag.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.BL\\Models\\Tag.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\Tag.cs",
+              "RelativeToolTip": "DIYPlatform.BL\\Models\\Tag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T12:24:14.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectMapping.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Mapping\\ProjectMapping.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Mapping\\ProjectMapping.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Mapping\\ProjectMapping.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Mapping\\ProjectMapping.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwCIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T17:18:42.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Dtos\\UserLoginDto.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\UserLoginDto.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Dtos\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:53:26.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateProjectDto.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\CreateProjectDto.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Dtos\\CreateProjectDto.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\CreateProjectDto.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Dtos\\CreateProjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T17:33:24.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProjectDto.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\ProjectDto.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Dtos\\ProjectDto.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\ProjectDto.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Dtos\\ProjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T17:20:52.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Program.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAcwE4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:41:37.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\appsettings.json",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-02T16:24:50.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Dtos\\UserDto.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Dtos\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:52:47.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:35:08.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PasswordHashProvider.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Security\\PasswordHashProvider.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Security\\PasswordHashProvider.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Security\\PasswordHashProvider.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Security\\PasswordHashProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:14:18.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "JwtTokenProvider.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Security\\JwtTokenProvider.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Security\\JwtTokenProvider.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Security\\JwtTokenProvider.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Security\\JwtTokenProvider.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwCcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:13:47.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoggingService.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Service\\LoggingService.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Service\\LoggingService.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Service\\LoggingService.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Service\\LoggingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:12:31.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "3DModelTag.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\3DModelTag.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.BL\\Models\\3DModelTag.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\3DModelTag.cs",
+              "RelativeToolTip": "DIYPlatform.BL\\Models\\3DModelTag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T12:24:59.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\User.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.BL\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\User.cs",
+              "RelativeToolTip": "DIYPlatform.BL\\Models\\User.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T12:03:20.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DIYPlatform.WebAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\DIYPlatform.WebAPI.csproj",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\DIYPlatform.WebAPI.csproj",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\DIYPlatform.WebAPI.csproj",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\DIYPlatform.WebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-02T11:50:22.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "3DModel.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\3DModel.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.BL\\Models\\3DModel.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Models\\3DModel.cs",
+              "RelativeToolTip": "DIYPlatform.BL\\Models\\3DModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T22:18:01.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DIYPlatform.BL.csproj",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\DIYPlatform.BL.csproj",
+              "RelativeDocumentMoniker": "DIYPlatform.BL\\DIYPlatform.BL.csproj",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\DIYPlatform.BL.csproj",
+              "RelativeToolTip": "DIYPlatform.BL\\DIYPlatform.BL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-02T11:46:16.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DIYPlatform.BL.csproj",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\DIYPlatform.BL.csproj",
+              "RelativeDocumentMoniker": "DIYPlatform.BL\\DIYPlatform.BL.csproj",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\DIYPlatform.BL.csproj",
+              "RelativeToolTip": "DIYPlatform.BL\\DIYPlatform.BL.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-02T11:45:37.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CommentController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\CommentController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Controllers\\CommentController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\CommentController.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Controllers\\CommentController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAawEwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:47:20.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AreaVM.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\AreaVM.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\ViewModels\\AreaVM.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\AreaVM.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\ViewModels\\AreaVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T22:42:05.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Program.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Program.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Program.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:14:40.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserHomeController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\UserHomeController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Controllers\\UserHomeController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\UserHomeController.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Controllers\\UserHomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:46:42.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\UserController.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAWwGMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:46:45.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CommentController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\CommentController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Controllers\\CommentController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\CommentController.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Controllers\\CommentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T19:26:46.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SearchVM.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\SearchVM.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\ViewModels\\SearchVM.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\SearchVM.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\ViewModels\\SearchVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:08:04.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EditProjectVM.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\EditProjectVM.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\ViewModels\\EditProjectVM.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\EditProjectVM.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\ViewModels\\EditProjectVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:07:47.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreateProjectVM.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\CreateProjectVM.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\ViewModels\\CreateProjectVM.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\CreateProjectVM.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\ViewModels\\CreateProjectVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:07:41.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProjectVM.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\ProjectVM.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\ViewModels\\ProjectVM.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\ProjectVM.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\ViewModels\\ProjectVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T20:25:27.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MaterialVM.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\MaterialVM.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\ViewModels\\MaterialVM.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\MaterialVM.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\ViewModels\\MaterialVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T20:25:22.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserVM.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\UserVM.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\ViewModels\\UserVM.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\UserVM.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\ViewModels\\UserVM.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:08:10.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CommentVM.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\CommentVM.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\ViewModels\\CommentVM.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\CommentVM.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\ViewModels\\CommentVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:50:26.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\ViewModels\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:07:58.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ProfileDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileDetails.cshtml",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Views\\User\\ProfileDetails.cshtml",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileDetails.cshtml",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Views\\User\\ProfileDetails.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T22:57:11.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ProfileEdit.cshtml",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileEdit.cshtml",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Views\\User\\ProfileEdit.cshtml",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileEdit.cshtml",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Views\\User\\ProfileEdit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T22:58:08.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ProfileEditBackup.cshtml",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileEditBackup.cshtml",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Views\\User\\ProfileEditBackup.cshtml",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileEditBackup.cshtml",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Views\\User\\ProfileEditBackup.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T22:58:44.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AreaController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\AreaController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Controllers\\AreaController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Controllers\\AreaController.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Controllers\\AreaController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAkwHsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T19:20:46.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ProfileDetailsBackup.cshtml",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileDetailsBackup.cshtml",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Views\\User\\ProfileDetailsBackup.cshtml",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\User\\ProfileDetailsBackup.cshtml",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Views\\User\\ProfileDetailsBackup.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T22:58:52.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AreaMapping.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Mapping\\AreaMapping.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebAPI\\Mapping\\AreaMapping.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\Mapping\\AreaMapping.cs",
+              "RelativeToolTip": "DIYPlatform.WebAPI\\Mapping\\AreaMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T23:01:08.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\AjaxTest\\Index.cshtml",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Views\\AjaxTest\\Index.cshtml",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\AjaxTest\\Index.cshtml",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Views\\AjaxTest\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T22:56:28.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AjaxHtml.cshtml",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\AjaxTest\\AjaxHtml.cshtml",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Views\\AjaxTest\\AjaxHtml.cshtml",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\AjaxTest\\AjaxHtml.cshtml",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Views\\AjaxTest\\AjaxHtml.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T22:56:22.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Controllers\\ProjectController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAApwKwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:16:11.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\AutoMapper\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\AutoMapper\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\AutoMapper\\MappingProfile.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\AutoMapper\\MappingProfile.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB8AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T21:50:30.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IProjectRepository.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Services\\IProjectRepository.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.BL\\Services\\IProjectRepository.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Services\\IProjectRepository.cs",
+              "RelativeToolTip": "DIYPlatform.BL\\Services\\IProjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T21:46:49.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MaterialController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\MaterialController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Controllers\\MaterialController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\MaterialController.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Controllers\\MaterialController.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAswIcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:47:00.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-25T22:46:25.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\appsettings.json",
+              "RelativeToolTip": "DIYPlatform.WebApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-25T22:46:10.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ICaching.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Services\\ICaching.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Services\\ICaching.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Services\\ICaching.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Services\\ICaching.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T21:48:06.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Caching.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Services\\Caching.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Services\\Caching.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Services\\Caching.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Services\\Caching.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T21:47:49.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ProjectRepository.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Services\\ProjectRepository.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.BL\\Services\\ProjectRepository.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.BL\\Services\\ProjectRepository.cs",
+              "RelativeToolTip": "DIYPlatform.BL\\Services\\ProjectRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwEAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T21:19:46.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\Project\\Details.cshtml",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Views\\Project\\Details.cshtml",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Views\\Project\\Details.cshtml",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Views\\Project\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T21:55:02.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AreaController.cs",
+              "DocumentMoniker": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\AreaController.cs",
+              "RelativeDocumentMoniker": "DIYPlatform.WebApp\\Controllers\\AreaController.cs",
+              "ToolTip": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebApp\\Controllers\\AreaController.cs",
+              "RelativeToolTip": "DIYPlatform.WebApp\\Controllers\\AreaController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T18:03:36.298Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

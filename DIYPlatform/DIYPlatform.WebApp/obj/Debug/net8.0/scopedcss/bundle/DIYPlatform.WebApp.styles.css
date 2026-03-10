@@ -1,0 +1,210 @@
+/* _content/DIYPlatform.WebApp/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-wga8pxhf7f] {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+}
+
+a[b-wga8pxhf7f] {
+    color: #9C90FC;
+}
+
+.btn-primary[b-wga8pxhf7f] {
+    color: #132426;
+    background-color: #9C90FC;
+    border-color: #7C6FE0
+}
+
+.nav-pills .nav-link.active[b-wga8pxhf7f], .nav-pills .show > .nav-link[b-wga8pxhf7f] {
+    color: #132426;
+    background-color: #9C90FC;
+    border-color: #7C6FE0
+}
+
+.border-top[b-wga8pxhf7f] {
+    border-top: 1px solid #e5e5e5;
+}
+
+.border-bottom[b-wga8pxhf7f] {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-wga8pxhf7f] {
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-wga8pxhf7f] {
+    font-size: 1rem;
+    line-height: inherit;
+}
+
+.footer[b-wga8pxhf7f] {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 60px;
+}
+/* site.user.css */
+body[b-wga8pxhf7f] {
+    background-color: #132426; /* navy */
+    color: #ccc; /* gris claro para leer en oscuro */
+    font-family: 'Open Sans', sans-serif;
+}
+
+.navbar[b-wga8pxhf7f] {
+    background-color: #9C90FC; /* lila */
+}
+
+    .navbar a[b-wga8pxhf7f], .navbar-brand[b-wga8pxhf7f] {
+        color: #132426; /* navy */
+    }
+
+h1[b-wga8pxhf7f], h2[b-wga8pxhf7f], h3[b-wga8pxhf7f] {
+    font-family: 'Space Mono', monospace;
+    color: #9C90FC; /* lila */
+}
+
+/* _content/DIYPlatform.WebApp/Views/Shared/_LayoutAdmin.cshtml.rz.scp.css */
+/* Please see documentation at https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-g6j80mtp4c] {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+}
+
+a[b-g6j80mtp4c] {
+    color: #E05A29;
+}
+
+.btn-primary[b-g6j80mtp4c] {
+    color: #F2ECEC;
+    background-color: #E05A29;
+    border-color: #B5481F;
+}
+
+.nav-pills .nav-link.active[b-g6j80mtp4c], .nav-pills .show > .nav-link[b-g6j80mtp4c] {
+    color: #F2ECEC;
+    background-color: #E05A29;
+    border-color: #B5481F;
+}
+
+.border-top[b-g6j80mtp4c] {
+    border-top: 1px solid #e5e5e5;
+}
+
+.border-bottom[b-g6j80mtp4c] {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-g6j80mtp4c] {
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-g6j80mtp4c] {
+    font-size: 1rem;
+    line-height: inherit;
+}
+
+.footer[b-g6j80mtp4c] {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 60px;
+}
+/* site.user.css */
+body[b-g6j80mtp4c] {
+    background-color: #F2ECEC; /* cream */
+    color: #2A2A2A; /* gris oscuro */
+    font-family: 'Open Sans', sans-serif;
+}
+
+.navbar[b-g6j80mtp4c] {
+    background-color: #E05A29; /* orange */
+}
+.navbar a[b-g6j80mtp4c], .navbar-brand[b-g6j80mtp4c] {
+        color: #F2ECEC; /* cream */
+
+}
+
+h1[b-g6j80mtp4c], h2[b-g6j80mtp4c], h3[b-g6j80mtp4c] {
+    font-family: 'Space Mono', monospace;
+    color: #E05A29; /* orange */
+}
+
+/* _content/DIYPlatform.WebApp/Views/Shared/_LayoutUser.cshtml.rz.scp.css */
+/* Please see documentation at https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-dofrga57oq] {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+}
+
+a[b-dofrga57oq] {
+    color: #9C90FC;
+}
+
+.btn-primary[b-dofrga57oq] {
+    color: #132426;
+    background-color: #9C90FC;
+    border-color: #7C6FE0
+}
+
+.nav-pills .nav-link.active[b-dofrga57oq], .nav-pills .show > .nav-link[b-dofrga57oq] {
+    color: #132426;
+    background-color: #9C90FC;
+    border-color: #7C6FE0
+}
+
+.border-top[b-dofrga57oq] {
+    border-top: 1px solid #e5e5e5;
+}
+
+.border-bottom[b-dofrga57oq] {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-dofrga57oq] {
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-dofrga57oq] {
+    font-size: 1rem;
+    line-height: inherit;
+}
+
+.footer[b-dofrga57oq] {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 60px;
+}
+/* site.user.css */
+body[b-dofrga57oq] {
+    background-color: #132426; /* navy */
+    color: #ccc; /* gris claro para leer en oscuro */
+    font-family: 'Open Sans', sans-serif;
+}
+
+.navbar[b-dofrga57oq] {
+    background-color: #9C90FC; /* lila */
+}
+
+    .navbar a[b-dofrga57oq], .navbar-brand[b-dofrga57oq] {
+        color: #132426; /* navy */
+    }
+
+h1[b-dofrga57oq], h2[b-dofrga57oq], h3[b-dofrga57oq] {
+    font-family: 'Space Mono', monospace;
+    color: #9C90FC; /* lila */
+}
+

@@ -1,0 +1,39 @@
+﻿@model DIYPlatform.WebApp.ViewModels.CommentVM
+
+@{
+    ViewData["Title"] = "Add";
+}
+
+<h1 class="text-center">New Comment</h1>
+<hr class="mx-auto" style="width: 50%;" />
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-8 mx-auto">
+            <form asp-action="Add" method="post">
+                @Html.AntiForgeryToken()
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <!-- Campo oculto para ModelId -->
+                @Html.HiddenFor(m => m.ModelId)
+
+                <div class="form-group">
+                    <label asp-for="Content" class="control-label"></label>
+                    <input  asp-for="Content" class="form-control" rows="5"></>
+                    <span asp-validation-for="Content" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mt-3 d-flex justify-content-center gap-2">
+                    <input type="submit" value="Add Comment" class="btn btn-primary" />
+                    <a asp-action="Index" asp-controller="Model" class="btn btn-secondary">Back To List</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

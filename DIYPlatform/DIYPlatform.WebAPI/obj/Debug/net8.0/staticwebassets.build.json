@@ -1,0 +1,743 @@
+{
+  "Version": 1,
+  "Hash": "gp5oopJPXNiyMMsCIIzqm0uMN6Z9c2maEWbF6zD1b/c=",
+  "Source": "DIYPlatform.WebAPI",
+  "BasePath": "_content/DIYPlatform.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "DIYPlatform.WebAPI\\wwwroot",
+      "Source": "DIYPlatform.WebAPI",
+      "ContentRoot": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\",
+      "BasePath": "_content/DIYPlatform.WebAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.css",
+      "SourceId": "DIYPlatform.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\",
+      "BasePath": "_content/DIYPlatform.WebAPI",
+      "RelativePath": "login#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ldmbgkxynu",
+      "Integrity": "CbYrtb75vTEJCpDtbmUBMaJPsI0MH1yDAlH44qrIG1o=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\login.css"
+    },
+    {
+      "Identity": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.html",
+      "SourceId": "DIYPlatform.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\",
+      "BasePath": "_content/DIYPlatform.WebAPI",
+      "RelativePath": "login#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "smuql2xub6",
+      "Integrity": "bNW9T9FQkImb6iwGuCqpxH8UyTCzPXbmlXhOd/RilAo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\login.html"
+    },
+    {
+      "Identity": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.js",
+      "SourceId": "DIYPlatform.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\",
+      "BasePath": "_content/DIYPlatform.WebAPI",
+      "RelativePath": "login#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7twe7fof06",
+      "Integrity": "ZR8bbE9g+Xy1RTRc6d2RImbIDs2cl28sGA7w7tilFfY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\login.js"
+    },
+    {
+      "Identity": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.css",
+      "SourceId": "DIYPlatform.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\",
+      "BasePath": "_content/DIYPlatform.WebAPI",
+      "RelativePath": "logs#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rhy0x1e194",
+      "Integrity": "YcysVr/FyJHRyL6C1HCKuyfGxGYVDc4npJQZ283DqA4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\logs.css"
+    },
+    {
+      "Identity": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.html",
+      "SourceId": "DIYPlatform.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\",
+      "BasePath": "_content/DIYPlatform.WebAPI",
+      "RelativePath": "logs#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jnshw4869g",
+      "Integrity": "saQdTLRP7UfcD4qTAynfUHEFmlHoA9qB2BTEdBkpHr8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\logs.html"
+    },
+    {
+      "Identity": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.js",
+      "SourceId": "DIYPlatform.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\",
+      "BasePath": "_content/DIYPlatform.WebAPI",
+      "RelativePath": "logs#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "o4plfsi274",
+      "Integrity": "iI7zIv7ztFm9WluwN7M9uk7xUBiuScCq5pt8LOLVefg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\logs.js"
+    },
+    {
+      "Identity": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\spinner.css",
+      "SourceId": "DIYPlatform.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\",
+      "BasePath": "_content/DIYPlatform.WebAPI",
+      "RelativePath": "spinner#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "a0q8pqn7vp",
+      "Integrity": "VjkTnzjicuKVYNASLTl73h6bUKAn7r/UE+tnUB6XWE4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\spinner.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "login.7twe7fof06.js",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "988"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZR8bbE9g+Xy1RTRc6d2RImbIDs2cl28sGA7w7tilFfY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 16:02:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7twe7fof06"
+        },
+        {
+          "Name": "label",
+          "Value": "login.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZR8bbE9g+Xy1RTRc6d2RImbIDs2cl28sGA7w7tilFfY="
+        }
+      ]
+    },
+    {
+      "Route": "login.css",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1789"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CbYrtb75vTEJCpDtbmUBMaJPsI0MH1yDAlH44qrIG1o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 17:56:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CbYrtb75vTEJCpDtbmUBMaJPsI0MH1yDAlH44qrIG1o="
+        }
+      ]
+    },
+    {
+      "Route": "login.html",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "969"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bNW9T9FQkImb6iwGuCqpxH8UyTCzPXbmlXhOd/RilAo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 16:51:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-bNW9T9FQkImb6iwGuCqpxH8UyTCzPXbmlXhOd/RilAo="
+        }
+      ]
+    },
+    {
+      "Route": "login.js",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "988"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZR8bbE9g+Xy1RTRc6d2RImbIDs2cl28sGA7w7tilFfY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 16:02:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZR8bbE9g+Xy1RTRc6d2RImbIDs2cl28sGA7w7tilFfY="
+        }
+      ]
+    },
+    {
+      "Route": "login.ldmbgkxynu.css",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1789"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CbYrtb75vTEJCpDtbmUBMaJPsI0MH1yDAlH44qrIG1o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 17:56:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ldmbgkxynu"
+        },
+        {
+          "Name": "label",
+          "Value": "login.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CbYrtb75vTEJCpDtbmUBMaJPsI0MH1yDAlH44qrIG1o="
+        }
+      ]
+    },
+    {
+      "Route": "login.smuql2xub6.html",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "969"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bNW9T9FQkImb6iwGuCqpxH8UyTCzPXbmlXhOd/RilAo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 16:51:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "smuql2xub6"
+        },
+        {
+          "Name": "label",
+          "Value": "login.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-bNW9T9FQkImb6iwGuCqpxH8UyTCzPXbmlXhOd/RilAo="
+        }
+      ]
+    },
+    {
+      "Route": "logs.css",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2933"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YcysVr/FyJHRyL6C1HCKuyfGxGYVDc4npJQZ283DqA4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 17:43:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YcysVr/FyJHRyL6C1HCKuyfGxGYVDc4npJQZ283DqA4="
+        }
+      ]
+    },
+    {
+      "Route": "logs.html",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1685"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"saQdTLRP7UfcD4qTAynfUHEFmlHoA9qB2BTEdBkpHr8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 17:43:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-saQdTLRP7UfcD4qTAynfUHEFmlHoA9qB2BTEdBkpHr8="
+        }
+      ]
+    },
+    {
+      "Route": "logs.jnshw4869g.html",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1685"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"saQdTLRP7UfcD4qTAynfUHEFmlHoA9qB2BTEdBkpHr8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 17:43:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jnshw4869g"
+        },
+        {
+          "Name": "label",
+          "Value": "logs.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-saQdTLRP7UfcD4qTAynfUHEFmlHoA9qB2BTEdBkpHr8="
+        }
+      ]
+    },
+    {
+      "Route": "logs.js",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1794"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iI7zIv7ztFm9WluwN7M9uk7xUBiuScCq5pt8LOLVefg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 15:56:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iI7zIv7ztFm9WluwN7M9uk7xUBiuScCq5pt8LOLVefg="
+        }
+      ]
+    },
+    {
+      "Route": "logs.o4plfsi274.js",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1794"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iI7zIv7ztFm9WluwN7M9uk7xUBiuScCq5pt8LOLVefg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 15:56:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "o4plfsi274"
+        },
+        {
+          "Name": "label",
+          "Value": "logs.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iI7zIv7ztFm9WluwN7M9uk7xUBiuScCq5pt8LOLVefg="
+        }
+      ]
+    },
+    {
+      "Route": "logs.rhy0x1e194.css",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2933"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YcysVr/FyJHRyL6C1HCKuyfGxGYVDc4npJQZ283DqA4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 17:43:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rhy0x1e194"
+        },
+        {
+          "Name": "label",
+          "Value": "logs.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YcysVr/FyJHRyL6C1HCKuyfGxGYVDc4npJQZ283DqA4="
+        }
+      ]
+    },
+    {
+      "Route": "spinner.a0q8pqn7vp.css",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\spinner.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "383"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VjkTnzjicuKVYNASLTl73h6bUKAn7r/UE+tnUB6XWE4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 14:50:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "a0q8pqn7vp"
+        },
+        {
+          "Name": "label",
+          "Value": "spinner.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-VjkTnzjicuKVYNASLTl73h6bUKAn7r/UE+tnUB6XWE4="
+        }
+      ]
+    },
+    {
+      "Route": "spinner.css",
+      "AssetFile": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\spinner.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "383"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VjkTnzjicuKVYNASLTl73h6bUKAn7r/UE+tnUB6XWE4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Jun 2025 14:50:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-VjkTnzjicuKVYNASLTl73h6bUKAn7r/UE+tnUB6XWE4="
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+﻿@using NuGet.Protocol
+@using DIYPlatform.WebApp.ViewModels
+@model IEnumerable<DIYPlatform.WebApp.ViewModels.AreaVM>
+
+@{
+    ViewData["Title"] = "Index";
+    AreaVM newArea = null;
+    if (TempData.ContainsKey("newArea"))
+    {
+        newArea = ((string)TempData["newArea"]).FromJson<AreaVM>();
+                <div class="alert alert-primary new-genre d-none" role="alert">
+                    A new area @newArea.Name has been created.
+                </div>
+    }
+}
+
+<h1>List of Areas</h1>
+<hr />
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Name)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+                <tr>
+                    <td>
+                    @Html.DisplayFor(modelItem => item.Name)
+                    </td>
+                    <td>
+                        <div class="btn-group">
+                        @Html.ActionLink("Edit", "Edit", new { id = item.Id }, new { @class = "btn btn-outline-primary" })
+                        @Html.ActionLink("Delete", "Delete", new { id = item.Id }, new { @class = "btn btn-outline-danger" })
+                        </div>
+                    </td>
+                </tr>
+        }
+    </tbody>
+</table>
+<p>
+    <a asp-action="Add" class="btn btn-outline-primary">Create New</a>
+</p>
+<div class="toast-container">
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11" id="toast-placeholder">
+    </div>
+</div>
+
+@section Scripts {
+        <script>
+            document.addEventListener("DOMContentLoaded", function (event) {
+                const newAreaAlert = $("div.new-area");
+                const newAreaText = newAreaAlert.text().trim();
+                newAreaAlert.remove();
+                if (newGenreText) {
+                    createToast(
+                        "New Area created",
+                        "Just now",
+                        newAreaText,
+                        2500);
+                }
+            });
+        </script>
+}
+

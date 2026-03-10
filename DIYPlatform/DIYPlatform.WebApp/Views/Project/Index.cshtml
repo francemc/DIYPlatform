@@ -1,0 +1,79 @@
+﻿@model DIYPlatform.WebApp.ViewModels.SearchVM
+
+@{
+    ViewData["Title"] = "Models";
+}
+
+<div class="container mt-4">
+    <h1 class="mb-4">List of Models</h1>
+
+    <form id="searchForm" asp-action="Search" method="GET" class="mb-4">
+        <div class="row g-2 align-items-center">
+            <div class="col-md-6">
+                <input asp-for="Q" class="form-control" placeholder="Search projects..." />
+            </div>
+            <div class="col-md-2">
+                <select asp-for="OrderBy" class="form-select">
+                    <option value="">Sort by</option>
+                    <option value="title">Title</option>
+                    <option value="description">Description</option>
+                    <option value="area">Area</option>
+                    <option value="material">Tag</option>
+                </select>
+            </div>
+            <div class="col-md-2">
+                <select asp-for="Size" class="form-select">
+                    <option value="5">5 items</option>
+                    <option value="10">10 items</option>
+                    <option value="20">20 items</option>
+                    <option value="50">50 items</option>
+                </select>
+            </div>
+            <div class="col-md-2">
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="bi bi-search"></i> Search
+                </button>
+            </div>
+        </div>
+    </form>
+
+    <div id="searchResults">
+        <partial name="_SearchPartial" model="Model" />
+    </div>
+
+    @if (User.IsInRole("Admin"))
+    {
+        <div class="mt-3">
+            <a asp-action="Add" class="btn btn-success">
+                <i class="bi bi-plus-circle"></i> Create New Model
+            </a>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function() {
+            // Handle form submission
+            $("#searchForm").on("submit", function(e) {
+                e.preventDefault();
+                loadResults($(this).serialize());
+            });
+
+            // Handle pagination clicks (delegated event)
+            $(document).on("click", "#searchResults .page-link", function(e) {
+                e.preventDefault();
+                loadResults($(this).attr("href").split('?')[1]);
+            });
+
+            function loadResults(query) {
+                $("#searchResults").load("@Url.Action("SearchPartial", "Model")?" + query, function() {
+                    // Optional: Scroll to results after load
+                    $('html, body').animate({
+                        scrollTop: $("#searchResults").offset().top - 20
+                    }, 200);
+                });
+            }
+        });
+    </script>
+}

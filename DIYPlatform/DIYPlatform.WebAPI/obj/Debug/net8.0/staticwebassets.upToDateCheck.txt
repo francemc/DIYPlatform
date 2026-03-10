@@ -1,0 +1,7 @@
+wwwroot\login.css
+wwwroot\login.html
+wwwroot\login.js
+wwwroot\logs.css
+wwwroot\logs.html
+wwwroot\logs.js
+wwwroot\spinner.css

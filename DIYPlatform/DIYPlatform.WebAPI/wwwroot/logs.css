@@ -1,0 +1,139 @@
+﻿body {
+    font-family: Arial, Tahoma, Serif;
+    color: #263238;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+nav {
+    display: flex; /* Flex para layout horizontal */
+    justify-content: space-between; /* Separar extremos */
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #cfd8dc;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+    nav.top-nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: #cfd8dc;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 1000;
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    nav li {
+        padding-left: 1rem;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #0d47a1;
+        font-weight: 600;
+        transition: opacity 0.3s ease;
+    }
+
+        nav a:hover {
+            opacity: 0.5;
+            cursor: pointer;
+        }
+
+.content-wrapper {
+    padding: 1rem 2rem;
+    margin-top: 70px; /* espacio para nav superior */
+    margin-bottom: 70px; /* espacio para nav inferior */
+    overflow-y: auto;
+    max-height: calc(100vh - 140px);
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #cfd8dc;
+    display: flex;
+    justify-content: center;
+    padding: 0.75rem 2rem;
+    box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+}
+
+    .bottom-nav ul {
+        display: flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .bottom-nav li {
+        padding-left: 1rem;
+    }
+
+    .bottom-nav a {
+        text-decoration: none;
+        color: #0d47a1;
+        font-weight: 600;
+        transition: opacity 0.3s ease;
+    }
+
+        .bottom-nav a:hover {
+            opacity: 0.5;
+        }
+
+.top-bar-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+    .top-bar-controls .form-select {
+        width: auto;
+        min-width: 100px;
+    }
+
+.content-wrapper {
+    margin-top: 80px; /* deja espacio para la nav superior */
+    margin-bottom: 80px; /* deja espacio para la nav inferior */
+    padding: 1rem 2rem;
+}
+
+/* NAV INFERIOR */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #cfd8dc;
+    display: flex;
+    justify-content: flex-end;
+    padding: 0.75rem 2rem;
+    box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+/* Agrupar select y botón horizontalmente */
+.controls-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+    .controls-wrapper .form-select {
+        min-width: 100px;
+    }
+
+    .controls-wrapper button {
+        white-space: nowrap;
+    }

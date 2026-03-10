@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Registration Successful";
+ 
+}
+
+<div class="container mt-5 text-center">
+    <h2>Usuario creado con éxito ✅</h2>
+    <p>Serás redirigido a la página de inicio de sesión en unos segundos...</p>
+    <a asp-controller="User" asp-action="Login" class="btn btn-primary mt-3">Ir al Login ahora</a>
+</div>
+
+<!-- Redirección automática después de 5 segundos -->
+<script>
+    setTimeout(function () {
+        window.location.href = '@Url.Action("Login", "User")';
+    }, 5000);
+</script>

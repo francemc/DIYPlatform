@@ -1,0 +1,55 @@
+﻿@model IEnumerable<DIYPlatform.WebApp.ViewModels.CommentVM>
+@using DIYPlatform.WebApp.ViewModels
+@{
+    ViewData["Title"] = "Index";
+    var newComment = ViewBag.NewComment as CommentVM;
+    if (newComment != null)
+    {
+        <div class="alert alert-primary">
+            New comment added: @newComment.Content (Model: @newComment.ModelId)
+        </div>
+    }
+}
+
+<h1>Index</h1>
+
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Username)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Content)
+            </th>
+           
+            <th>
+                @Html.DisplayNameFor(model => model.CreatedAt)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ModelId)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Username)
+                </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Content)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CreatedAt)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ModelId)
+            </td>
+          
+        </tr>
+}
+    </tbody>
+</table>

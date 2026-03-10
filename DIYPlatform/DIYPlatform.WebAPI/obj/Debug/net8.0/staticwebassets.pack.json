@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.css",
+      "PackagePath": "staticwebassets\\login.css"
+    },
+    {
+      "Id": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.html",
+      "PackagePath": "staticwebassets\\login.html"
+    },
+    {
+      "Id": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\login.js",
+      "PackagePath": "staticwebassets\\login.js"
+    },
+    {
+      "Id": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.css",
+      "PackagePath": "staticwebassets\\logs.css"
+    },
+    {
+      "Id": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.html",
+      "PackagePath": "staticwebassets\\logs.html"
+    },
+    {
+      "Id": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\logs.js",
+      "PackagePath": "staticwebassets\\logs.js"
+    },
+    {
+      "Id": "C:\\Users\\frame\\Desktop\\DIYPlatform\\DIYPlatform\\DIYPlatform.WebAPI\\wwwroot\\spinner.css",
+      "PackagePath": "staticwebassets\\spinner.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DIYPlatform.WebAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DIYPlatform.WebAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.DIYPlatform.WebAPI.props",
+      "PackagePath": "build\\DIYPlatform.WebAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.DIYPlatform.WebAPI.props",
+      "PackagePath": "buildMultiTargeting\\DIYPlatform.WebAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.DIYPlatform.WebAPI.props",
+      "PackagePath": "buildTransitive\\DIYPlatform.WebAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

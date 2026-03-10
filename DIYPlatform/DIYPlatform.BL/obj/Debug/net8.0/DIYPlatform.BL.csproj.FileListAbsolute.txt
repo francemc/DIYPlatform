@@ -1,0 +1,16 @@
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\bin\Debug\net8.0\appsettings.json
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\bin\Debug\net8.0\DIYPlatform.BL.deps.json
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\bin\Debug\net8.0\DIYPlatform.BL.runtimeconfig.json
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\bin\Debug\net8.0\DIYPlatform.BL.dll
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\bin\Debug\net8.0\DIYPlatform.BL.pdb
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\obj\Debug\net8.0\DIYPlatform.BL.csproj.AssemblyReference.cache
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\obj\Debug\net8.0\DIYPlatform.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\obj\Debug\net8.0\DIYPlatform.BL.AssemblyInfoInputs.cache
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\obj\Debug\net8.0\DIYPlatform.BL.AssemblyInfo.cs
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\obj\Debug\net8.0\DIYPlatform.BL.csproj.CoreCompileInputs.cache
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\obj\Debug\net8.0\DIYPlatform.BL.dll
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\obj\Debug\net8.0\refint\DIYPlatform.BL.dll
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\obj\Debug\net8.0\DIYPlatform.BL.pdb
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\obj\Debug\net8.0\DIYPlatform.BL.genruntimeconfig.cache
+C:\Users\frame\Desktop\DIYPlatform\DIYPlatform\DIYPlatform.BL\obj\Debug\net8.0\ref\DIYPlatform.BL.dll

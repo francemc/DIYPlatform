@@ -1,0 +1,82 @@
+﻿@model DIYPlatform.WebApp.ViewModels.EditModelVM
+
+@{
+    ViewData["Title"] = "Edit Model";
+}
+
+<h1>Edit Model</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-8">
+        <form asp-action="Edit" class="card">
+            <div class="card-header bg-light">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h4 class="mb-0">Model Details</h4>
+                    <div>
+                        <a asp-action="Index" class="btn btn-secondary btn-sm">Back to List</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                <input type="hidden" asp-for="Id" />
+
+                <div class="form-group mb-3">
+                    <label asp-for="Title" class="control-label"></label>
+                    <input asp-for="Title" class="form-control" />
+                    <span asp-validation-for="Title" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Description" class="control-label"></label>
+                    <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                    <span asp-validation-for="Description" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="AreaId" class="control-label"></label>
+                    <select asp-for="AreaId" asp-items="ViewBag.AreaDdlItems" class="form-control">
+                        <option value="">-- Select Area --</option>
+                    </select>
+                    <span asp-validation-for="AreaId" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-4">
+                    <label asp-for="TagIds" class="control-label"></label>
+                    <select asp-for="TagIds" asp-items="ViewBag.TagDdlItems" multiple class="form-control">
+                    </select>
+                    <span asp-validation-for="TagIds" class="text-danger"></span>
+                    <small class="form-text text-muted">Hold Ctrl to select multiple materials</small>
+                </div>
+            </div>
+            <div class="card-footer bg-light">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <!-- Botón Delete como ActionLink -->
+                        <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">
+                            <i class="bi bi-trash"></i> Delete Model
+                        </a>
+                    </div>
+                    <div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="bi bi-save"></i> Save Changes
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    <script>
+        function confirmDelete(id) {
+            if (confirm('Are you sure you want to delete this project? This action cannot be undone.')) {
+                window.location.href = '@Url.Action("Delete", "Model")/' + id;
+            }
+        }
+    </script>
+}

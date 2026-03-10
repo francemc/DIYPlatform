@@ -1,0 +1,83 @@
+﻿@{
+    var user = this.ViewContext.HttpContext.User;
+    bool loggedIn = false;
+    string username = "";
+    if (user != null && !string.IsNullOrEmpty(user.Identity.Name))
+    {
+        loggedIn = true;
+        username = user.Identity.Name;
+    }
+
+    ViewData["Title"] = "Welcome to DIYPlatform";
+}
+
+
+<div class="text-center my-5">
+    <h1 class="display-4">Unleash Your Creativity</h1>
+    <p class="lead">Discover and share tips & tricks for your next DIY project.</p>
+</div>
+
+<hr />
+
+<section class="container my-5">
+    <h2 class="text-center mb-4">Explore by Area</h2>
+    <div class="row text-center">
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">🎨 Art</h5>
+                    <p class="card-text">Creative artistic tips to bring beauty to everyday life.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">🏛️ Architecture</h5>
+                    <p class="card-text">Structural ideas and tips inspired by design and form.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">♻️ Recycling</h5>
+                    <p class="card-text">Smart and sustainable upcycling projects anyone can try.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">🛠️ DIY</h5>
+                    <p class="card-text">Do-it-yourself tips for fixing, building and personalizing.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container my-5">
+    <h2 class="text-center mb-4">Use What You Have</h2>
+    <p class="lead text-center">Filter projects by the materials you love working with:</p>
+    <div class="d-flex justify-content-center flex-wrap gap-3 mt-3">
+        <span class="badge bg-secondary fs-5">🪵 Wood</span>
+        <span class="badge bg-secondary fs-5">🧲 Metal</span>
+        <span class="badge bg-secondary fs-5">🍷 Glass</span>
+        <span class="badge bg-secondary fs-5">🧴 Plastic</span>
+    </div>
+</section>
+@if (!loggedIn)
+{
+    <div class="text-center my-5">
+        <a href="/User/Register" class="btn btn-outline-success btn-lg">Join the Community</a>
+    </div>
+}
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function (event) {
+            const parallax = new Backpax('.js-parallax');
+        });
+    </script>
+}
